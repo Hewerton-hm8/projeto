@@ -6,7 +6,7 @@ const LINKS = {
   Suporte: [
     { label: 'Diagnóstico Gratuito', href: '#contato' },
     { label: 'Contato', href: '#contato' },
-    { label: 'Política de Privacidade', href: 'https://docs.google.com/document/d/1gqPPmyCuze_7tS6leL7ZLKj15DNfnImvKLsGJmCR75w/edit?usp=sharing' },
+    { label: 'Política de Privacidade', href: '/privacidade.html' },
     { label: 'Termos de Uso', href: 'https://docs.google.com/document/d/16J8Zxo8lafMY8mueOeD3S8B7lWAMMctziIBcO9W669s/edit?usp=sharing' },
   ],
 }

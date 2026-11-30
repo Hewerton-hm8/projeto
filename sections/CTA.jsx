@@ -136,8 +136,9 @@ export default function CTA() {
                 </button>
 
                 <p className="form-disclaimer">
-                  Ao enviar, você concorda com nossa política de privacidade.
-                  Não compartilhamos seus dados.
+                  Ao enviar, você concorda com nossa{' '}
+                  <a href="/privacidade.html">política de privacidade</a>.
+                  Não vendemos seus dados.
                 </p>
               </form>
             )}
